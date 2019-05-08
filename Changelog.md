@@ -16,3 +16,4 @@ The Android App project starts for Group 14
 - Setup ListView for our app
 - Added a menu and a search bar for our app
 - Updated **AndroidManifest.xml** and **build.gradle (Module.app)** to use Volley
+- Used Volley to conduct a "Real Search" from a [server](http://rameau.sandklef.com:9090/search/products/all/)
