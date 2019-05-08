@@ -15,4 +15,4 @@ The Android App project starts for Group 14
 - Added some fake products for our app
 - Setup ListView for our app
 - Added a menu and a search bar for our app
-- Updated AndroidManifest.xml and build.gradle (Module.app) to use Volley
+- Updated **AndroidManifest.xml** and **build.gradle (Module.app)** to use Volley
