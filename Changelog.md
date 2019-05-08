@@ -1,5 +1,4 @@
 This is the changelog for our app
 
-# Test
-## Test
-### Test
+# Changelog 2019-05-08
+### The Android App project starts for Group 14
