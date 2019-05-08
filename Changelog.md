@@ -4,6 +4,7 @@ This is the changelog for our app
 
 
 [0.1.0] - 2019-05-08
+
 The Android App project starts for Group 14
 ### Added
 - This GitHub repository
