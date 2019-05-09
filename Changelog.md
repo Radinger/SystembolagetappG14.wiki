@@ -1,9 +1,12 @@
 This is the changelog for our app
 
+## [0.1.1] - 2019-05-08
+
+### Changes
+- Implemented Serializable and made it so that products show information when clicked on! :)
 
 
-
-[0.1.0] - 2019-05-08
+## [0.1.0] - 2019-05-08
 
 The Android App project starts for Group 14
 ### Changes
