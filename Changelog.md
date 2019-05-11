@@ -1,5 +1,12 @@
 This is the changelog for our app
 
+## [0.2.0]
+
+### Changes
+- Added an age verification process.
+- Changed startup activity to **Aldersgrans.java** instead of **MainActivity.java**
+
+
 ## [0.1.1] - 2019-05-08
 
 ### Changes
