@@ -1,6 +1,18 @@
 This is the changelog for our app
 
-## [0.2.0]
+
+## [0.3.0] 2019-05-13
+
+### Changes
+- Added a call to _finish()_ when you click the "Yes" button. This ensures that you cannot go back to our **Aldergrans** activity.
+- Removed the _ActionBar_ for our app.
+- Added a background for our **Aldergrans** activity.
+
+### Started
+- Figuring out the **Search_dialog.xml** file to set up the search of products.
+- Looked into how to change shapes of buttons. 
+
+## [0.2.0] 2019-05-10
 
 ### Changes
 - Added an age verification process.
