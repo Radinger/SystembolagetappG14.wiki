@@ -1,6 +1,14 @@
 This is the changelog for our app
 
 
+## [0.4.0] 2019-05-15
+
+### Changes
+- Added an _OnClickListener_ for **Searchactivity**.
+- Added background gradient for activities.
+- Added a **Searchactivity** for our Search button
+- Added transparency to our buttons.
+- Updated the design for the **Aldergrans** activity.
 ## [0.3.0] 2019-05-13
 
 ### Changes
