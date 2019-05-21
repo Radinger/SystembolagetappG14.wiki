@@ -1,6 +1,14 @@
 This is the changelog for our app
 
 
+## [0.5.0] 2019-05-21
+
+### Changes
+- Pressing the _searchbutton_ now starts the _search dialog_ box
+- Removed our fake products under **MainActivity**
+- Added a new background to all activites
+- Added text to icons in **SearchActivity**
+
 ## [0.4.0] 2019-05-15
 
 ### Changes
@@ -9,6 +17,7 @@ This is the changelog for our app
 - Added a **Searchactivity** for our Search button
 - Added transparency to our buttons.
 - Updated the design for the **Aldergrans** activity.
+
 ## [0.3.0] 2019-05-13
 
 ### Changes
